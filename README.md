@@ -1,12 +1,37 @@
 # Superpowers for Antigravity
 
-[Superpowers](https://github.com/obra/superpowers) 工作流适配到 [Antigravity](https://antigravity.ai) 平台。
+[English](./README.en.md) | [中文](./README.md)
+
+[Superpowers](https://github.com/obra/superpowers) 工作流适配到 [Antigravity](https://antigravity.google/) 平台。
 
 Superpowers 是一套完整的软件开发工作流，基于可组合的 "skills" 和初始指令，确保你的 AI 助手正确地使用它们。
 
+
+## 安装
+
+1. 克隆或下载本项目到本地。
+
+### 项目级安装（推荐）
+将本项目根目录下的 `.agent` 文件夹完整复制到你目标项目的根目录下。
+
+### 全局安装（用户级别）
+如果你希望在所有项目中使用 Superpowers：
+1. 将 `.agent/rules` 文件夹中的内容复制到 `~/.gemini/` 目录下。
+2. 将 `.agent/skills` 文件夹复制到 `~/.gemini/antigravity/skills` 目录下。
+3. 将 `.agent/workflows` 文件夹复制到 `~/.gemini/antigravity/global_workflows` 目录下。
+
+### 验证安装
+1. 打开 Antigravity 客户端。
+2. 点击右上角的 **Additional Options** -> **Customization**。
+3. 查看 **rules** 和 **workflows** 是否已成功导入并显示。
+
+![验证安装](./assets/antigravity-customization.png)
+
+![使用命令](./assets/antigravity-command-use.png)
+
 ## 适配说明
 
-根据 [给 Antigravity 装上超级大脑](https://mp.weixin.qq.com/s/CY8x6Cg9Dpx8dekKbBxVYQ) 文章的指导，本仓库完成了以下适配：
+本仓库完成了以下适配：
 
 | Superpowers (Claude Code) | Antigravity 适配 |
 |---------------------------|------------------|
@@ -76,5 +101,4 @@ AI 会自动遵循 Superpowers 工作流。
 ## 相关链接
 
 - [Superpowers 官方文档](https://github.com/obra/superpowers)
-- [Antigravity 平台](https://antigravity.ai)
-- [适配教程：给 Antigravity 装上超级大脑](https://mp.weixin.qq.com/s/CY8x6Cg9Dpx8dekKbBxVYQ)
+- [Antigravity 平台](https://antigravity.google/)
