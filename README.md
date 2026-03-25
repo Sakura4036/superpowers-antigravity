@@ -96,6 +96,8 @@ AI 会自动遵循 Superpowers 工作流。
 
 - 原始仓库: https://github.com/obra/superpowers
 - 原作者: Jesse Vincent
+- 同步版本: 5.0.5
+- 同步日期: 2026-03-25
 - 许可: MIT License
 
 ## 相关链接

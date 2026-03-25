@@ -95,6 +95,8 @@ The AI will automatically follow the Superpowers workflows.
 
 - Original repository: https://github.com/obra/superpowers
 - Original author: Jesse Vincent
+- Synced version: 5.0.5
+- Sync date: 2026-03-25
 - License: MIT License
 
 ## Related Links
